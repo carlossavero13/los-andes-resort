@@ -3,7 +3,7 @@ import { Playfair_Display, Poppins, Inter } from "next/font/google";
 import Script from "next/script";
 import "./globals.css";
 import BookingModal from "@/components/ui/BookingModal";
-import ExitIntentPopup from "@/components/ui/ExitIntentPopup";
+
 import SmoothScroll from "@/components/ui/SmoothScroll";
 import Preloader from "@/components/ui/Preloader";
 
@@ -293,7 +293,7 @@ export default function RootLayout({
           <Preloader />
           {children}
           <BookingModal />
-          <ExitIntentPopup />
+
           <CookieBanner />
         </SmoothScroll>
       </body>
