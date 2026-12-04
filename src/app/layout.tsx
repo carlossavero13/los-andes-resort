@@ -6,6 +6,7 @@ import BookingModal from "@/components/ui/BookingModal";
 
 import SmoothScroll from "@/components/ui/SmoothScroll";
 import Preloader from "@/components/ui/Preloader";
+import { Analytics } from "@vercel/analytics/next";
 
 import CookieBanner from "@/components/ui/CookieBanner";
 
@@ -296,6 +297,7 @@ export default function RootLayout({
 
           <CookieBanner />
         </SmoothScroll>
+        <Analytics />
       </body>
     </html>
   );
